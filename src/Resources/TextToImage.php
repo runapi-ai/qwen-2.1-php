@@ -24,7 +24,6 @@ readonly class TextToImage extends TypedConfiguredResource
      *   background?: string,
      *   callback_url?: string,
      *   enable_prompt_expansion?: bool,
-     *   enable_safety_checker?: bool,
      *   output_format?: string,
      *   output_resolution?: string,
      *   seed?: int
@@ -54,7 +53,6 @@ readonly class TextToImage extends TypedConfiguredResource
      *   background?: string,
      *   callback_url?: string,
      *   enable_prompt_expansion?: bool,
-     *   enable_safety_checker?: bool,
      *   output_format?: string,
      *   output_resolution?: string,
      *   seed?: int

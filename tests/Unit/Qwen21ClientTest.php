@@ -39,7 +39,6 @@ final class Qwen21ClientTest extends TestCase
             'aspect_ratio' => '1:1',
             'output_format' => 'png',
             'enable_prompt_expansion' => true,
-            'enable_safety_checker' => true,
             'callback_url' => '']);
 
         $body = json_decode((string) $transport->requests[0]->getBody(), true, flags: JSON_THROW_ON_ERROR);
@@ -65,7 +64,6 @@ final class Qwen21ClientTest extends TestCase
             'aspect_ratio' => '1:1',
             'output_format' => 'png',
             'enable_prompt_expansion' => true,
-            'enable_safety_checker' => true,
             'seed' => 1]);
 
         self::assertInstanceOf(CompletedImageTaskResponse::class, $result);
@@ -91,7 +89,6 @@ final class Qwen21ClientTest extends TestCase
             'aspect_ratio' => '1:1',
             'output_format' => 'png',
             'enable_prompt_expansion' => true,
-            'enable_safety_checker' => true,
             'seed' => 1]);
     }
 
